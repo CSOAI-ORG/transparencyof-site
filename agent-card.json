@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "TransparencyOf",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, MCP, API",
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Free",
+      "price": "0",
+      "priceCurrency": "GBP"
+    },
+    {
+      "@type": "Offer",
+      "name": "Pro",
+      "price": "29",
+      "priceCurrency": "GBP"
+    },
+    {
+      "@type": "Offer",
+      "name": "Enterprise",
+      "price": "199",
+      "priceCurrency": "GBP"
+    }
+  ],
+  "featureList": [
+    "explainability-report-mcp",
+    "ai-bom-mcp",
+    "a2a-governance-bridge-mcp",
+    "EU AI Act Article 50 mapping"
+  ],
+  "url": "https://transparencyof.ai",
+  "provider": {
+    "@type": "Organization",
+    "name": "MEOK AI Labs",
+    "url": "https://meok.ai"
+  },
+  "description": "AI Transparency BOM"
+}

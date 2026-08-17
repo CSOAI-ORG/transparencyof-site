@@ -1,0 +1,31 @@
+{
+  "schema_version": "2025-06",
+  "publisher": {
+    "name": "CSOAI Hive",
+    "legal_entity": "MEOK AI LTD",
+    "url": "https://csoai.org"
+  },
+  "site": {
+    "name": "TransparencyOf",
+    "domain": "transparencyof.ai",
+    "sector": "compliance"
+  },
+  "registry": "https://csoai.org/.well-known/mcp.json",
+  "published_mcp_servers_total": 271,
+  "servers": [
+    {
+      "name": "watermarking-authenticity-mcp",
+      "tool": "watermarking-authenticity-mcp.sign",
+      "description": "Watermark and cryptographically sign AI-generated content directly from any agent or pipeline.",
+      "endpoint": "https://transparencyof.ai/mcp/watermarking-authenticity-mcp",
+      "tier": "vertical"
+    },
+    {
+      "name": "watermarking-authenticity-mcp",
+      "tool": "watermarking-authenticity-mcp.verify",
+      "description": "Verify content provenance and detect tampering for any signed asset.",
+      "endpoint": "https://transparencyof.ai/mcp/watermarking-authenticity-mcp",
+      "tier": "vertical"
+    }
+  ]
+}
